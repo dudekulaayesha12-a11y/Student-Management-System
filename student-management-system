@@ -1,0 +1,9 @@
+student-management-system/
+│
+├── src/
+│   ├── Main.java
+│   ├── Student.java
+│   └── StudentManagement.java
+│
+├── README.md
+└── .gitignore
